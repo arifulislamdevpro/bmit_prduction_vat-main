@@ -1,0 +1,9 @@
+User Details                  User Name             Password
+
+Super Admin(All Access)      superadmin             superadmin1234
+
+Sales Center                 bananiuser1            12345678
+
+Khulna Sales Center          khulnauser1            12345678
+
+Gulshan Sales Center         gulshanuser1           12345678

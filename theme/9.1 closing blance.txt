@@ -1,0 +1,9 @@
+ Table Name  opening_balance_91
+
+opening_vat  || opening_sd || closing_date || created_at
+
+   0.00           0.00          12-2022       2022-11-21 11:52:45
+
+
+
+Here closing_date =  12-2022 means that All data are November month closing and December month opening. 
